@@ -1,0 +1,42 @@
+{
+  "name": "rag-llm",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "nodemon --watch src --ext ts --exec ts-node src/app.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@pinecone-database/pinecone": "^6.1.2",
+    "@prisma/client": "^6.16.2",
+    "@types/cors": "^2.8.19",
+    "@types/jsonwebtoken": "^9.0.10",
+    "axios": "^1.12.2",
+    "bcryptjs": "^3.0.2",
+    "cheerio": "^1.1.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "fetch-blob": "^4.0.0",
+    "ioredis": "^5.7.0",
+    "jsdom": "^27.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "langchain": "^0.3.34",
+    "pg": "^8.16.3",
+    "playwright": "^1.55.0",
+    "puppeteer": "^24.22.0"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/jsdom": "^21.1.7",
+    "@types/node": "^24.5.0",
+    "@types/pg": "^8.15.5",
+    "nodemon": "^3.1.10",
+    "prisma": "^6.16.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.2"
+  }
+}

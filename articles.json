@@ -1,0 +1,70 @@
+[
+  {
+    "title": "India wins Cricket World Cup",
+    "url": "https://news.com/1",
+    "text": "India won the cricket world cup today after defeating Australia in a thrilling final match held in Mumbai."
+  },
+  {
+    "title": "Stock Market Hits Record High",
+    "url": "https://news.com/2",
+    "text": "The stock market reached an all-time high today, driven by gains in the tech and energy sectors."
+  },
+  {
+    "title": "NASA Discovers New Earth-Like Planet",
+    "url": "https://news.com/3",
+    "text": "NASA scientists have discovered a new Earth-like planet located in the habitable zone of a nearby star system."
+  },
+  {
+    "title": "AI Revolutionizes Healthcare Diagnosis",
+    "url": "https://news.com/4",
+    "text": "Artificial intelligence is being used to detect diseases like cancer and Alzheimer's with unprecedented accuracy."
+  },
+  {
+    "title": "Global Warming Reaches Critical Threshold",
+    "url": "https://news.com/5",
+    "text": "Scientists warn that global temperatures have reached a dangerous tipping point, urging immediate global action."
+  },
+  {
+    "title": "Olympics 2024: Paris Gears Up",
+    "url": "https://news.com/6",
+    "text": "Preparations are underway in Paris for the 2024 Olympic Games with new infrastructure projects and security measures."
+  },
+  {
+    "title": "Tech Giants Face Antitrust Hearings",
+    "url": "https://news.com/7",
+    "text": "Top executives from major tech firms testified in front of Congress today amid rising concerns about market dominance."
+  },
+  {
+    "title": "Breakthrough in Battery Technology",
+    "url": "https://news.com/8",
+    "text": "Researchers at MIT have developed a new lithium-silicon battery that lasts 5x longer than current lithium-ion models."
+  },
+  {
+    "title": "New COVID Variant Raises Concern",
+    "url": "https://news.com/9",
+    "text": "Health officials are monitoring a new COVID-19 variant that appears to be more transmissible but less severe."
+  },
+  {
+    "title": "Wildfires Spread Across California",
+    "url": "https://news.com/10",
+    "text": "Massive wildfires continue to rage across Northern California, displacing thousands and destroying homes."
+  },
+  {
+  "title": "About Vais Engineering",
+  "url": "https://vais.co.in/about",
+  "text": "Vais Engineering is a technology company based in India, focused on building high-performance software and hardware systems. The company works on projects involving artificial intelligence, embedded systems, and full-stack development. Through its platform vais.co.in, it showcases innovations, technical blogs, and open-source contributions in Rust, TypeScript, and cloud infrastructure. Vais Engineering is also known for creating end-to-end RAG pipelines, developer tools, and productivity enhancements for engineers."
+},
+{
+  "title": "Contact - Vais Engineering",
+  "url": "https://vais.co.in/contact",
+  "text": "Let's Connect. We're here to help and answer any questions you might have. We look forward to hearing from you. Email: info@vais.co.in | Phone: +91 83439 39495 | Hours: Monday - Saturday, 9:00 AM - 6:00 PM | Address: Deganga, Taki Road, North 24 PGS, 743423. Connect with us on social media: Facebook (https://www.facebook.com/VAISEngg), LinkedIn (https://in.linkedin.com/company/vais-engineering-private-limited), Instagram (https://www.instagram.com/vais_engineering/)."
+}
+,
+{
+  "title": "vais",
+  "url": "https://vais.co.in/contact",
+  "text": "Vais Engineering is a technology company based in India, focused on building high-performance software and hardware systems. The company works on projects involving artificial intelligence, embedded systems, and full-stack development. Through its platform vais.co.in, it showcases innovations, technical blogs, and open-source contributions in Rust, TypeScript, and cloud infrastructure. Vais Engineering is also known for creating end-to-end RAG pipelines, developer tools, and productivity enhancements for engineers."
+
+ }
+
+]
